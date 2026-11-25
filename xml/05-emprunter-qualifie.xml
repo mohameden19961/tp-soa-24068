@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Partie B (contract-first) : elementFormDefault="qualified", donc les
+     enfants idAdherent et isbn portent le prefixe bib:. -->
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:bib="http://supnum.mr/bib">
+  <soap:Header>
+    <bib:jeton>abc123</bib:jeton>
+  </soap:Header>
+  <soap:Body>
+    <bib:emprunterLivre>
+      <bib:idAdherent>A-117</bib:idAdherent>
+      <bib:isbn>978-1-234-5678-9</bib:isbn>
+    </bib:emprunterLivre>
+  </soap:Body>
+</soap:Envelope>

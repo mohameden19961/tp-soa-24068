@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fault SOAP 1.2 ecrit a la main, tel qu'un service 1.2 le renverrait
+     pour l'ISBN invalide 978-2-10. -->
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope"
+               xmlns:bib="http://supnum.mr/bib">
+  <soap:Body>
+    <soap:Fault>
+      <soap:Code>
+        <soap:Value>soap:Sender</soap:Value>
+      </soap:Code>
+      <soap:Reason>
+        <soap:Text xml:lang="fr">ISBN mal forme : 978-2-10</soap:Text>
+      </soap:Reason>
+      <soap:Detail>
+        <bib:ErreurISBN>
+          <bib:valeur>978-2-10</bib:valeur>
+        </bib:ErreurISBN>
+      </soap:Detail>
+    </soap:Fault>
+  </soap:Body>
+</soap:Envelope>
